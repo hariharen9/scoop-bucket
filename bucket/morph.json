@@ -1,12 +1,12 @@
 {
-    "version": "1.1.1",
+    "version": "2.0.0",
     "description": "The Universal File Converter for the Command Line.",
     "homepage": "https://github.com/hariharen9/morph",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hariharen9/morph/releases/download/v1.1.1/morph.exe",
-            "hash": "9fc1286b0bd1948c750deac62447671838e07a18beb90e7e5f1c12b0c24dbcd6"
+            "url": "https://github.com/hariharen9/morph/releases/download/v2.0.0/morph.exe",
+            "hash": "d436e036c91b688d27b5bf0af1993f573147feba8af9887c261f1d31c7d7a588"
         }
     },
     "bin": "morph.exe",
